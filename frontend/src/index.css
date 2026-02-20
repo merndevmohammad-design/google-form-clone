@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+
+
+
+:root {
+  --primary: #1E1F20;
+  --secondary: #0E0E0E;
+  --text-color: #E3E3E3;
+}
+@theme {
+  /* Colors */
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  /* Breakpoints */
+  --breakpoint-xs: 30rem; /* 480px */
+}
+body {
+  font-family: "Google Sans", Roboto, "Noto Sans Myanmar UI",
+    "Noto Sans Khmer", Arial, sans-serif;
+  font-style: normal;
+  color: var(--text-color);
+  background-color: var(--primary);
+}
